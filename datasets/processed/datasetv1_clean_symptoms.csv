@@ -1,0 +1,110 @@
+doc_id,entity,entity_group,score
+2,fatigue,Sign_symptom,0.9998010993003845
+10,fatigue,Sign_symptom,0.9999191761016846
+10,pain,Sign_symptom,0.9995549321174622
+10,brain fog,Sign_symptom,0.9468287825584412
+15,anxiety,Sign_symptom,0.9951706528663635
+16,brain fog,Sign_symptom,0.6229948997497559
+17,cough,Sign_symptom,0.9999539852142334
+23,brain fog,Sign_symptom,0.6803229451179504
+23,fatigue,Sign_symptom,0.9998672008514404
+23,fatigue,Sign_symptom,0.9999257326126099
+32,pain,Sign_symptom,0.9999558925628662
+34,fatigue,Sign_symptom,0.9954545497894287
+34,brain fog,Sign_symptom,0.9869150519371033
+48,anxiety,Sign_symptom,0.9998290538787842
+49,shortness of breath,Sign_symptom,0.9999246597290039
+49,cough,Sign_symptom,0.999950647354126
+49,pain,Sign_symptom,0.9999626874923706
+49,fatigue,Sign_symptom,0.9999555349349976
+49,pain,Sign_symptom,0.9999403953552246
+49,depression,Sign_symptom,0.9999344348907471
+49,anxiety,Sign_symptom,0.9999352693557739
+53,pain,Sign_symptom,0.9999003410339355
+55,panic attacks,Sign_symptom,0.9999159574508667
+56,fatigue,Sign_symptom,0.9999097585678101
+56,pain,Sign_symptom,0.9998632669448853
+56,pain,Sign_symptom,0.9984455704689026
+73,scarring,Sign_symptom,0.9984104037284851
+73,brain fog,Sign_symptom,0.9951716065406799
+74,shortness of breath,Sign_symptom,0.9999326467514038
+74,scarring,Sign_symptom,0.9446029663085938
+74,fatigue,Sign_symptom,0.9999228715896606
+74,brain fog,Sign_symptom,0.9057052731513977
+75,fatigue,Sign_symptom,0.9998395442962646
+76,cough,Sign_symptom,0.9998772144317627
+76,fatigue,Sign_symptom,0.9999576807022095
+79,pain,Sign_symptom,0.999909520149231
+80,dizziness,Sign_symptom,0.9999122619628906
+94,concentration,Sign_symptom,0.9965673685073853
+99,brain fog,Sign_symptom,0.9999001026153564
+99,pain,Sign_symptom,0.9999454021453857
+99,headache,Sign_symptom,0.9999163150787354
+99,pain,Sign_symptom,0.9999457597732544
+99,anxiety,Sign_symptom,0.999910831451416
+99,fatigue,Sign_symptom,0.9999544620513916
+106,concentration,Sign_symptom,0.49348142743110657
+107,pain,Sign_symptom,0.8563199043273926
+123,fatigue,Sign_symptom,0.9998190999031067
+129,fatigue,Sign_symptom,0.9999032020568848
+132,fatigue,Sign_symptom,0.998450517654419
+137,fatigue,Sign_symptom,0.9999300241470337
+137,fatigue,Sign_symptom,0.9999383687973022
+140,cough,Sign_symptom,0.9994658827781677
+140,cough,Sign_symptom,0.9857164621353149
+146,pain,Sign_symptom,0.9999338388442993
+147,numb,Sign_symptom,0.9996730089187622
+148,headache,Sign_symptom,0.9999170303344727
+148,fatigue,Sign_symptom,0.9998589754104614
+149,fatigue,Sign_symptom,0.9999210834503174
+153,out of breath,Sign_symptom,0.998856246471405
+156,pain,Sign_symptom,0.9999728202819824
+156,fever,Sign_symptom,0.9999698400497437
+157,shortness of breath,Sign_symptom,0.9998764991760254
+157,cough,Sign_symptom,0.9998654127120972
+157,pain,Sign_symptom,0.9999552965164185
+157,sleep,Sign_symptom,0.997776210308075
+159,anxiety,Sign_symptom,0.999825656414032
+160,headache,Sign_symptom,0.9998593330383301
+160,fatigue,Sign_symptom,0.9998809099197388
+160,pain,Sign_symptom,0.9999492168426514
+166,pain,Sign_symptom,0.999915599822998
+166,headache,Sign_symptom,0.9999490976333618
+166,nausea,Sign_symptom,0.9999421834945679
+170,cough,Sign_symptom,0.9999538660049438
+170,fever,Sign_symptom,0.999950647354126
+170,cough,Sign_symptom,0.9813340306282043
+171,cough,Sign_symptom,0.9997901320457458
+173,fever,Sign_symptom,0.9999488592147827
+173,fever,Sign_symptom,0.9999173879623413
+179,cough,Sign_symptom,0.9999244213104248
+179,headache,Sign_symptom,0.9999589920043945
+179,pain,Sign_symptom,0.9999613761901855
+179,pain,Sign_symptom,0.9999632835388184
+179,shortness of breath,Sign_symptom,0.9998993873596191
+180,headache,Sign_symptom,0.9999605417251587
+180,pain,Sign_symptom,0.9999607801437378
+181,cough,Sign_symptom,0.9992689490318298
+181,pain,Sign_symptom,0.9999645948410034
+184,headache,Sign_symptom,0.9999573230743408
+185,nausea,Sign_symptom,0.9999462366104126
+185,brain fog,Sign_symptom,0.9852697253227234
+187,out of breath,Sign_symptom,0.9982679486274719
+187,headache,Sign_symptom,0.99996018409729
+187,pain,Sign_symptom,0.9999561309814453
+188,pain,Sign_symptom,0.9999535083770752
+190,shortness of breath,Sign_symptom,0.9999254941940308
+200,anxiety,Sign_symptom,0.9999212026596069
+204,fatigue,Sign_symptom,0.9999442100524902
+204,brain fog,Sign_symptom,0.6326508522033691
+204,pain,Sign_symptom,0.9999586343765259
+206,scarring,Sign_symptom,0.9997546076774597
+207,pain,Sign_symptom,0.9999382495880127
+207,fatigue,Sign_symptom,0.9997420907020569
+217,fatigue,Sign_symptom,0.9999194145202637
+219,fatigue,Sign_symptom,0.5348048210144043
+221,fatigue,Sign_symptom,0.9999407529830933
+223,fatigue,Sign_symptom,0.9998852014541626
+223,shortness of breath,Sign_symptom,0.9999135136604309
+223,pain,Sign_symptom,0.9999630451202393
+223,concentration,Sign_symptom,0.6077550649642944

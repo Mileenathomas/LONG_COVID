@@ -1,0 +1,95 @@
+symptom_1,symptom_2,count,pair
+brain fog,fatigue,21,brain fog + fatigue
+fatigue,pain,21,fatigue + pain
+brain fog,pain,17,brain fog + pain
+fatigue,shortness of breath,15,fatigue + shortness of breath
+pain,shortness of breath,15,pain + shortness of breath
+headache,pain,14,headache + pain
+anxiety,fatigue,14,anxiety + fatigue
+fatigue,sleep,12,fatigue + sleep
+brain fog,headache,12,brain fog + headache
+fatigue,headache,12,fatigue + headache
+nausea,pain,11,nausea + pain
+anxiety,depression,10,anxiety + depression
+brain fog,depression,8,brain fog + depression
+fatigue,migraine,8,fatigue + migraine
+headache,shortness of breath,8,headache + shortness of breath
+brain fog,sleep,7,brain fog + sleep
+fatigue,nausea,7,fatigue + nausea
+fatigue,inflammation,7,fatigue + inflammation
+inflammation,pain,7,inflammation + pain
+migraine,pain,7,migraine + pain
+anxiety,pain,7,anxiety + pain
+dizziness,pain,7,dizziness + pain
+depression,pain,6,depression + pain
+dizziness,shortness of breath,6,dizziness + shortness of breath
+anxiety,brain fog,6,anxiety + brain fog
+anxiety,sleep,6,anxiety + sleep
+pain,sleep,6,pain + sleep
+brain fog,inflammation,5,brain fog + inflammation
+fatigue,malaise,5,fatigue + malaise
+dizziness,fatigue,5,dizziness + fatigue
+depression,fatigue,5,depression + fatigue
+inflammation,shortness of breath,5,inflammation + shortness of breath
+brain fog,nausea,5,brain fog + nausea
+fatigue,tingling,4,fatigue + tingling
+anxiety,shortness of breath,4,anxiety + shortness of breath
+shortness of breath,sleep,4,shortness of breath + sleep
+pain,tingling,4,pain + tingling
+malaise,pain,4,malaise + pain
+headache,migraine,4,headache + migraine
+numb,pain,4,numb + pain
+anxiety,migraine,3,anxiety + migraine
+fatigue,panic attacks,3,fatigue + panic attacks
+brain fog,malaise,3,brain fog + malaise
+dizziness,sleep,3,dizziness + sleep
+anxiety,headache,3,anxiety + headache
+headache,sleep,3,headache + sleep
+brain fog,panic attacks,3,brain fog + panic attacks
+numb,shortness of breath,3,numb + shortness of breath
+brain fog,tingling,3,brain fog + tingling
+brain fog,numb,3,brain fog + numb
+numb,tingling,3,numb + tingling
+dizziness,nausea,3,dizziness + nausea
+nausea,numb,3,nausea + numb
+dizziness,headache,3,dizziness + headache
+brain fog,shortness of breath,3,brain fog + shortness of breath
+migraine,shortness of breath,3,migraine + shortness of breath
+headache,malaise,2,headache + malaise
+anxiety,inflammation,2,anxiety + inflammation
+brain fog,dizziness,2,brain fog + dizziness
+anxiety,tingling,2,anxiety + tingling
+depression,inflammation,2,depression + inflammation
+nausea,panic attacks,2,nausea + panic attacks
+nausea,shortness of breath,2,nausea + shortness of breath
+malaise,shortness of breath,2,malaise + shortness of breath
+pain,panic attacks,2,pain + panic attacks
+fatigue,numb,2,fatigue + numb
+headache,numb,2,headache + numb
+numb,panic attacks,2,numb + panic attacks
+depression,panic attacks,2,depression + panic attacks
+depression,shortness of breath,2,depression + shortness of breath
+nausea,tingling,2,nausea + tingling
+headache,nausea,2,headache + nausea
+malaise,migraine,2,malaise + migraine
+anxiety,dizziness,1,anxiety + dizziness
+depression,nausea,1,depression + nausea
+headache,inflammation,1,headache + inflammation
+depression,headache,1,depression + headache
+inflammation,nausea,1,inflammation + nausea
+dizziness,panic attacks,1,dizziness + panic attacks
+depression,sleep,1,depression + sleep
+migraine,nausea,1,migraine + nausea
+migraine,sleep,1,migraine + sleep
+panic attacks,shortness of breath,1,panic attacks + shortness of breath
+depression,numb,1,depression + numb
+dizziness,inflammation,1,dizziness + inflammation
+dizziness,numb,1,dizziness + numb
+migraine,tingling,1,migraine + tingling
+anxiety,nausea,1,anxiety + nausea
+panic attacks,sleep,1,panic attacks + sleep
+dizziness,migraine,1,dizziness + migraine
+brain fog,migraine,1,brain fog + migraine
+panic attacks,tingling,1,panic attacks + tingling
+anxiety,panic attacks,1,anxiety + panic attacks
+nausea,sleep,1,nausea + sleep

@@ -1,0 +1,110 @@
+doc_id,symptom,source
+2,fatigue,Dataset_v1
+10,fatigue,Dataset_v1
+10,pain,Dataset_v1
+10,brain fog,Dataset_v1
+15,anxiety,Dataset_v1
+16,brain fog,Dataset_v1
+17,cough,Dataset_v1
+23,brain fog,Dataset_v1
+23,fatigue,Dataset_v1
+23,fatigue,Dataset_v1
+32,pain,Dataset_v1
+34,fatigue,Dataset_v1
+34,brain fog,Dataset_v1
+48,anxiety,Dataset_v1
+49,shortness of breath,Dataset_v1
+49,cough,Dataset_v1
+49,pain,Dataset_v1
+49,fatigue,Dataset_v1
+49,pain,Dataset_v1
+49,depression,Dataset_v1
+49,anxiety,Dataset_v1
+53,pain,Dataset_v1
+55,panic attacks,Dataset_v1
+56,fatigue,Dataset_v1
+56,pain,Dataset_v1
+56,pain,Dataset_v1
+73,scarring,Dataset_v1
+73,brain fog,Dataset_v1
+74,shortness of breath,Dataset_v1
+74,scarring,Dataset_v1
+74,fatigue,Dataset_v1
+74,brain fog,Dataset_v1
+75,fatigue,Dataset_v1
+76,cough,Dataset_v1
+76,fatigue,Dataset_v1
+79,pain,Dataset_v1
+80,dizziness,Dataset_v1
+94,concentration,Dataset_v1
+99,brain fog,Dataset_v1
+99,pain,Dataset_v1
+99,headache,Dataset_v1
+99,pain,Dataset_v1
+99,anxiety,Dataset_v1
+99,fatigue,Dataset_v1
+106,concentration,Dataset_v1
+107,pain,Dataset_v1
+123,fatigue,Dataset_v1
+129,fatigue,Dataset_v1
+132,fatigue,Dataset_v1
+137,fatigue,Dataset_v1
+137,fatigue,Dataset_v1
+140,cough,Dataset_v1
+140,cough,Dataset_v1
+146,pain,Dataset_v1
+147,numb,Dataset_v1
+148,headache,Dataset_v1
+148,fatigue,Dataset_v1
+149,fatigue,Dataset_v1
+153,out of breath,Dataset_v1
+156,pain,Dataset_v1
+156,fever,Dataset_v1
+157,shortness of breath,Dataset_v1
+157,cough,Dataset_v1
+157,pain,Dataset_v1
+157,sleep,Dataset_v1
+159,anxiety,Dataset_v1
+160,headache,Dataset_v1
+160,fatigue,Dataset_v1
+160,pain,Dataset_v1
+166,pain,Dataset_v1
+166,headache,Dataset_v1
+166,nausea,Dataset_v1
+170,cough,Dataset_v1
+170,fever,Dataset_v1
+170,cough,Dataset_v1
+171,cough,Dataset_v1
+173,fever,Dataset_v1
+173,fever,Dataset_v1
+179,cough,Dataset_v1
+179,headache,Dataset_v1
+179,pain,Dataset_v1
+179,pain,Dataset_v1
+179,shortness of breath,Dataset_v1
+180,headache,Dataset_v1
+180,pain,Dataset_v1
+181,cough,Dataset_v1
+181,pain,Dataset_v1
+184,headache,Dataset_v1
+185,nausea,Dataset_v1
+185,brain fog,Dataset_v1
+187,out of breath,Dataset_v1
+187,headache,Dataset_v1
+187,pain,Dataset_v1
+188,pain,Dataset_v1
+190,shortness of breath,Dataset_v1
+200,anxiety,Dataset_v1
+204,fatigue,Dataset_v1
+204,brain fog,Dataset_v1
+204,pain,Dataset_v1
+206,scarring,Dataset_v1
+207,pain,Dataset_v1
+207,fatigue,Dataset_v1
+217,fatigue,Dataset_v1
+219,fatigue,Dataset_v1
+221,fatigue,Dataset_v1
+223,fatigue,Dataset_v1
+223,shortness of breath,Dataset_v1
+223,pain,Dataset_v1
+223,concentration,Dataset_v1

@@ -1,0 +1,1783 @@
+doc_id,symptom,source,severity,trajectory
+0,fatigue,Reddit,,Recovery
+0,anxiety,Reddit,,Recovery
+0,fatigue,Reddit,,Recovery
+0,sleep,Reddit,,Recovery
+0,dizziness,Reddit,,Recovery
+0,pain,Reddit,,Recovery
+0,fatigue,Reddit,,Recovery
+1,brain fog,Reddit,,Recovery
+2,fatigue,Reddit,,Recovery
+2,brain fog,Reddit,,Recovery
+5,anxiety,Reddit,,Persistent
+7,fatigue,Reddit,,Recovery
+7,malaise,Reddit,,Recovery
+7,headache,Reddit,,Recovery
+7,brain fog,Reddit,,Recovery
+7,fatigue,Reddit,,Recovery
+7,pain,Reddit,,Recovery
+7,pain,Reddit,,Recovery
+8,inflammation,Reddit,,Recovery
+9,brain fog,Reddit,severe,Recovery
+9,depression,Reddit,severe,Recovery
+10,depression,Reddit,,Unclear
+10,brain fog,Reddit,,Unclear
+10,brain fog,Reddit,,Unclear
+11,fatigue,Reddit,,Recovery
+13,anxiety,Reddit,severe,Unclear
+13,depression,Reddit,severe,Unclear
+14,brain fog,Reddit,,Recovery
+14,brain fog,Reddit,,Recovery
+14,brain fog,Reddit,,Recovery
+17,sleep,Reddit,,Relapse
+17,brain fog,Reddit,,Relapse
+17,fatigue,Reddit,,Relapse
+18,brain fog,Reddit,,Unclear
+20,fatigue,Reddit,,Recovery
+20,shortness of breath,Reddit,,Recovery
+22,sleep,Reddit,intense,Recovery
+22,pain,Reddit,intense,Recovery
+22,headache,Reddit,intense,Recovery
+24,brain fog,Reddit,,Unclear
+27,fatigue,Reddit,severe,Recovery
+27,fatigue,Reddit,mild,Recovery
+27,pain,Reddit,severe,Recovery
+27,pain,Reddit,mild,Recovery
+27,fatigue,Reddit,severe,Recovery
+27,fatigue,Reddit,mild,Recovery
+27,pain,Reddit,severe,Recovery
+27,pain,Reddit,mild,Recovery
+27,fatigue,Reddit,severe,Recovery
+27,fatigue,Reddit,mild,Recovery
+28,brain fog,Reddit,,Recovery
+28,sleep,Reddit,,Recovery
+29,fatigue,Reddit,,Recovery
+29,fatigue,Reddit,,Recovery
+29,fatigue,Reddit,,Recovery
+29,fatigue,Reddit,,Recovery
+31,brain fog,Reddit,,Persistent
+32,sleep,Reddit,severe,Recovery
+32,sleep,Reddit,severe,Recovery
+32,brain fog,Reddit,severe,Recovery
+33,fatigue,Reddit,,Unclear
+33,fatigue,Reddit,,Unclear
+33,fatigue,Reddit,,Unclear
+34,pain,Reddit,,Relapse
+34,brain fog,Reddit,,Relapse
+34,headache,Reddit,,Relapse
+35,brain fog,Reddit,severe,Relapse
+41,fatigue,Reddit,,Unclear
+41,fatigue,Reddit,,Unclear
+41,fatigue,Reddit,,Unclear
+41,fatigue,Reddit,,Unclear
+42,dizziness,Reddit,severe,Unclear
+44,headache,Reddit,,Unclear
+44,headache,Reddit,,Unclear
+44,fatigue,Reddit,,Unclear
+44,brain fog,Reddit,,Unclear
+44,headache,Reddit,,Unclear
+45,inflammation,Reddit,,Unclear
+46,depression,Reddit,,Unclear
+46,anxiety,Reddit,,Unclear
+47,brain fog,Reddit,,Unclear
+51,brain fog,Reddit,,Relapse
+51,brain fog,Reddit,,Relapse
+51,brain fog,Reddit,,Relapse
+52,brain fog,Reddit,,Unclear
+53,brain fog,Reddit,,Unclear
+54,anxiety,Reddit,,Unclear
+54,fatigue,Reddit,,Unclear
+55,anxiety,Reddit,severe,Recovery
+56,pain,Reddit,,Recovery
+58,migraine,Reddit,,Persistent
+58,pain,Reddit,,Persistent
+58,migraine,Reddit,,Persistent
+58,migraine,Reddit,,Persistent
+58,fatigue,Reddit,,Persistent
+58,migraine,Reddit,,Persistent
+58,fatigue,Reddit,,Persistent
+58,pain,Reddit,,Persistent
+60,inflammation,Reddit,,Persistent
+60,inflammation,Reddit,,Persistent
+61,pain,Reddit,,Recovery
+62,inflammation,Reddit,,Persistent
+65,pain,Reddit,severe,Recovery
+65,anxiety,Reddit,severe,Recovery
+65,depression,Reddit,severe,Recovery
+65,brain fog,Reddit,severe,Recovery
+65,headache,Reddit,severe,Recovery
+65,pain,Reddit,severe,Recovery
+65,inflammation,Reddit,severe,Recovery
+65,inflammation,Reddit,severe,Recovery
+65,inflammation,Reddit,severe,Recovery
+65,inflammation,Reddit,severe,Recovery
+67,shortness of breath,Reddit,,Recovery
+68,shortness of breath,Reddit,mild,Recovery
+69,fatigue,Reddit,,Recovery
+69,fatigue,Reddit,,Recovery
+69,fatigue,Reddit,,Recovery
+69,fatigue,Reddit,,Recovery
+70,fatigue,Reddit,,Recovery
+70,pain,Reddit,,Recovery
+70,depression,Reddit,,Recovery
+70,anxiety,Reddit,,Recovery
+70,brain fog,Reddit,,Recovery
+71,brain fog,Reddit,severe,Recovery
+71,depression,Reddit,severe,Recovery
+71,pain,Reddit,severe,Recovery
+71,inflammation,Reddit,severe,Recovery
+71,fatigue,Reddit,severe,Recovery
+71,nausea,Reddit,severe,Recovery
+72,sleep,Reddit,,Recovery
+72,fatigue,Reddit,,Recovery
+73,brain fog,Reddit,,Unclear
+73,brain fog,Reddit,,Unclear
+74,anxiety,Reddit,extreme,Recovery
+75,pain,Reddit,severe,Recovery
+75,pain,Reddit,severe,Recovery
+75,brain fog,Reddit,severe,Recovery
+76,brain fog,Reddit,mild,Persistent
+77,fatigue,Reddit,,Persistent
+78,brain fog,Reddit,,Unclear
+80,brain fog,Reddit,,Unclear
+82,fatigue,Reddit,,Unclear
+84,shortness of breath,Reddit,,Recovery
+84,fatigue,Reddit,,Recovery
+84,headache,Reddit,,Recovery
+84,brain fog,Reddit,,Recovery
+84,brain fog,Reddit,,Recovery
+85,pain,Reddit,extreme,Recovery
+86,fatigue,Reddit,,Recovery
+86,fatigue,Reddit,,Recovery
+86,fatigue,Reddit,,Recovery
+86,fatigue,Reddit,,Recovery
+87,brain fog,Reddit,,Recovery
+87,brain fog,Reddit,,Recovery
+89,brain fog,Reddit,,Persistent
+89,anxiety,Reddit,,Persistent
+89,depression,Reddit,,Persistent
+90,fatigue,Reddit,,Recovery
+90,headache,Reddit,,Recovery
+90,nausea,Reddit,,Recovery
+91,sleep,Reddit,mild,Recovery
+91,sleep,Reddit,severe,Recovery
+91,sleep,Reddit,mild,Recovery
+91,sleep,Reddit,severe,Recovery
+95,sleep,Reddit,moderate,Relapse
+95,sleep,Reddit,mild,Relapse
+97,brain fog,Reddit,,Persistent
+99,fatigue,Reddit,,Relapse
+100,fatigue,Reddit,,Relapse
+101,fatigue,Reddit,,Unclear
+102,fatigue,Reddit,,Persistent
+104,tingling,Reddit,severe,Persistent
+104,anxiety,Reddit,severe,Persistent
+104,tingling,Reddit,severe,Persistent
+104,tingling,Reddit,severe,Persistent
+104,fatigue,Reddit,severe,Persistent
+105,fatigue,Reddit,,Unclear
+107,fatigue,Reddit,,Recovery
+108,fatigue,Reddit,,Recovery
+109,fatigue,Reddit,,Persistent
+110,fatigue,Reddit,,Relapse
+112,fatigue,Reddit,mild,Recovery
+113,fatigue,Reddit,,Relapse
+113,fatigue,Reddit,,Relapse
+113,fatigue,Reddit,,Relapse
+115,fatigue,Reddit,,Unclear
+116,pain,Reddit,,Unclear
+116,fatigue,Reddit,,Unclear
+117,fatigue,Reddit,,Relapse
+117,fatigue,Reddit,,Relapse
+118,fatigue,Reddit,severe,Relapse
+119,anxiety,Reddit,mild,Unclear
+119,anxiety,Reddit,severe,Unclear
+119,sleep,Reddit,mild,Unclear
+119,sleep,Reddit,severe,Unclear
+119,fatigue,Reddit,mild,Unclear
+119,fatigue,Reddit,severe,Unclear
+119,fatigue,Reddit,mild,Unclear
+119,fatigue,Reddit,severe,Unclear
+120,fatigue,Reddit,severe,Recovery
+120,shortness of breath,Reddit,severe,Recovery
+120,anxiety,Reddit,severe,Recovery
+120,sleep,Reddit,severe,Recovery
+120,sleep,Reddit,severe,Recovery
+120,fatigue,Reddit,severe,Recovery
+121,fatigue,Reddit,,Recovery
+123,shortness of breath,Reddit,severe,Unclear
+123,dizziness,Reddit,severe,Unclear
+124,tingling,Reddit,,Unclear
+124,tingling,Reddit,,Unclear
+125,fatigue,Reddit,,Unclear
+126,fatigue,Reddit,,Unclear
+126,fatigue,Reddit,,Unclear
+128,fatigue,Reddit,severe,Recovery
+128,fatigue,Reddit,severe,Recovery
+129,fatigue,Reddit,,Unclear
+129,fatigue,Reddit,,Unclear
+129,fatigue,Reddit,,Unclear
+130,fatigue,Reddit,,Unclear
+130,fatigue,Reddit,,Unclear
+131,fatigue,Reddit,,Unclear
+132,nausea,Reddit,,Unclear
+133,pain,Reddit,,Persistent
+134,dizziness,Reddit,,Relapse
+134,pain,Reddit,,Relapse
+134,fatigue,Reddit,,Relapse
+135,fatigue,Reddit,,Unclear
+136,fatigue,Reddit,,Recovery
+137,fatigue,Reddit,,Relapse
+138,pain,Reddit,severe,Recovery
+138,pain,Reddit,mild,Recovery
+138,pain,Reddit,severe,Recovery
+138,pain,Reddit,mild,Recovery
+138,fatigue,Reddit,severe,Recovery
+138,fatigue,Reddit,mild,Recovery
+138,pain,Reddit,severe,Recovery
+138,pain,Reddit,mild,Recovery
+138,pain,Reddit,severe,Recovery
+138,pain,Reddit,mild,Recovery
+138,shortness of breath,Reddit,severe,Recovery
+138,shortness of breath,Reddit,mild,Recovery
+138,inflammation,Reddit,severe,Recovery
+138,inflammation,Reddit,mild,Recovery
+139,shortness of breath,Reddit,,Unclear
+140,fatigue,Reddit,,Unclear
+140,pain,Reddit,,Unclear
+141,fatigue,Reddit,,Recovery
+141,fatigue,Reddit,,Recovery
+141,fatigue,Reddit,,Recovery
+141,fatigue,Reddit,,Recovery
+141,fatigue,Reddit,,Recovery
+142,fatigue,Reddit,,Unclear
+142,fatigue,Reddit,,Unclear
+143,fatigue,Reddit,,Recovery
+144,fatigue,Reddit,mild,Recovery
+145,fatigue,Reddit,,Recovery
+147,fatigue,Reddit,,Relapse
+147,fatigue,Reddit,,Relapse
+147,fatigue,Reddit,,Relapse
+149,fatigue,Reddit,,Relapse
+150,pain,Reddit,severe,Recovery
+150,pain,Reddit,extreme,Recovery
+151,pain,Reddit,,Relapse
+151,pain,Reddit,,Relapse
+151,pain,Reddit,,Relapse
+151,pain,Reddit,,Relapse
+152,fatigue,Reddit,,Unclear
+153,fatigue,Reddit,,Relapse
+154,nausea,Reddit,mild,Recovery
+154,pain,Reddit,mild,Recovery
+155,anxiety,Reddit,moderate,Relapse
+155,anxiety,Reddit,severe,Relapse
+155,sleep,Reddit,moderate,Relapse
+155,sleep,Reddit,severe,Relapse
+155,sleep,Reddit,moderate,Relapse
+155,sleep,Reddit,severe,Relapse
+155,fatigue,Reddit,moderate,Relapse
+155,fatigue,Reddit,severe,Relapse
+156,anxiety,Reddit,severe,Persistent
+157,pain,Reddit,,Recovery
+157,shortness of breath,Reddit,,Recovery
+157,pain,Reddit,,Recovery
+157,pain,Reddit,,Recovery
+157,nausea,Reddit,,Recovery
+157,migraine,Reddit,,Recovery
+158,fatigue,Reddit,,Unclear
+158,fatigue,Reddit,,Unclear
+159,fatigue,Reddit,severe,Recovery
+159,fatigue,Reddit,moderate,Recovery
+159,fatigue,Reddit,mild,Recovery
+159,fatigue,Reddit,severe,Recovery
+159,fatigue,Reddit,moderate,Recovery
+159,fatigue,Reddit,mild,Recovery
+160,anxiety,Reddit,,Recovery
+160,anxiety,Reddit,,Recovery
+160,migraine,Reddit,,Recovery
+160,pain,Reddit,,Recovery
+160,fatigue,Reddit,,Recovery
+162,anxiety,Reddit,,Recovery
+162,depression,Reddit,,Recovery
+162,sleep,Reddit,,Recovery
+162,pain,Reddit,,Recovery
+162,shortness of breath,Reddit,,Recovery
+162,pain,Reddit,,Recovery
+177,pain,Reddit,mild,Unclear
+177,nausea,Reddit,mild,Unclear
+177,pain,Reddit,mild,Unclear
+177,nausea,Reddit,mild,Unclear
+177,nausea,Reddit,mild,Unclear
+177,pain,Reddit,mild,Unclear
+185,shortness of breath,Reddit,,Recovery
+186,anxiety,Reddit,,Unclear
+187,pain,Reddit,,Unclear
+189,fatigue,Reddit,,Unclear
+192,inflammation,Reddit,,Recovery
+192,inflammation,Reddit,,Recovery
+197,fatigue,Reddit,,Unclear
+198,anxiety,Reddit,,Recovery
+198,pain,Reddit,,Recovery
+201,pain,Reddit,severe,Unclear
+209,headache,Reddit,,Recovery
+209,anxiety,Reddit,,Recovery
+209,anxiety,Reddit,,Recovery
+211,nausea,Reddit,mild,Recovery
+211,nausea,Reddit,mild,Recovery
+211,nausea,Reddit,mild,Recovery
+211,fatigue,Reddit,mild,Recovery
+211,dizziness,Reddit,mild,Recovery
+211,fatigue,Reddit,mild,Recovery
+211,dizziness,Reddit,mild,Recovery
+211,panic attacks,Reddit,mild,Recovery
+215,pain,Reddit,mild,Persistent
+215,pain,Reddit,intense,Persistent
+215,tingling,Reddit,mild,Persistent
+215,tingling,Reddit,intense,Persistent
+215,tingling,Reddit,mild,Persistent
+215,tingling,Reddit,intense,Persistent
+215,numb,Reddit,mild,Persistent
+215,numb,Reddit,intense,Persistent
+216,headache,Reddit,,Unclear
+220,dizziness,Reddit,,Recovery
+223,pain,Reddit,,Unclear
+223,pain,Reddit,,Unclear
+223,pain,Reddit,,Unclear
+227,shortness of breath,Reddit,,Unclear
+227,shortness of breath,Reddit,,Unclear
+227,inflammation,Reddit,,Unclear
+228,sleep,Reddit,mild,Unclear
+228,anxiety,Reddit,mild,Unclear
+230,pain,Reddit,,Unclear
+230,tingling,Reddit,,Unclear
+231,anxiety,Reddit,extreme,Recovery
+240,dizziness,Reddit,,Recovery
+241,inflammation,Reddit,,Unclear
+241,dizziness,Reddit,,Unclear
+241,fatigue,Reddit,,Unclear
+242,fatigue,Reddit,mild,Recovery
+248,inflammation,Reddit,,Recovery
+248,pain,Reddit,,Recovery
+251,pain,Reddit,,Recovery
+253,inflammation,Reddit,,Recovery
+253,anxiety,Reddit,,Recovery
+256,malaise,Reddit,,Unclear
+256,fatigue,Reddit,,Unclear
+256,migraine,Reddit,,Unclear
+257,pain,Reddit,,Recovery
+262,inflammation,Reddit,,Unclear
+263,pain,Reddit,,Recovery
+263,pain,Reddit,,Recovery
+263,fatigue,Reddit,,Recovery
+263,brain fog,Reddit,,Recovery
+265,fatigue,Reddit,mild,Relapse
+265,anxiety,Reddit,mild,Relapse
+265,fatigue,Reddit,mild,Relapse
+265,anxiety,Reddit,mild,Relapse
+266,sleep,Reddit,,Persistent
+268,headache,Reddit,severe,Recovery
+268,pain,Reddit,severe,Recovery
+269,shortness of breath,Reddit,,Unclear
+271,shortness of breath,Reddit,,Relapse
+271,pain,Reddit,,Relapse
+272,shortness of breath,Reddit,,Unclear
+273,shortness of breath,Reddit,,Recovery
+275,fatigue,Reddit,,Unclear
+275,tingling,Reddit,,Unclear
+276,sleep,Reddit,severe,Recovery
+276,migraine,Reddit,severe,Recovery
+276,pain,Reddit,severe,Recovery
+276,migraine,Reddit,severe,Recovery
+276,shortness of breath,Reddit,severe,Recovery
+276,pain,Reddit,severe,Recovery
+277,fatigue,Reddit,,Unclear
+277,shortness of breath,Reddit,,Unclear
+278,fatigue,Reddit,,Recovery
+279,shortness of breath,Reddit,,Recovery
+280,fatigue,Reddit,,Persistent
+280,shortness of breath,Reddit,,Persistent
+280,pain,Reddit,,Persistent
+281,shortness of breath,Reddit,,Persistent
+281,fatigue,Reddit,,Persistent
+282,pain,Reddit,,Persistent
+282,migraine,Reddit,,Persistent
+282,pain,Reddit,,Persistent
+282,pain,Reddit,,Persistent
+283,shortness of breath,Reddit,,Recovery
+283,pain,Reddit,,Recovery
+284,panic attacks,Reddit,,Recovery
+284,brain fog,Reddit,,Recovery
+284,panic attacks,Reddit,,Recovery
+284,shortness of breath,Reddit,,Recovery
+284,depression,Reddit,,Recovery
+284,panic attacks,Reddit,,Recovery
+284,panic attacks,Reddit,,Recovery
+284,numb,Reddit,,Recovery
+284,fatigue,Reddit,,Recovery
+284,panic attacks,Reddit,,Recovery
+284,panic attacks,Reddit,,Recovery
+284,panic attacks,Reddit,,Recovery
+285,shortness of breath,Reddit,,Relapse
+285,shortness of breath,Reddit,,Relapse
+286,pain,Reddit,,Persistent
+286,brain fog,Reddit,,Persistent
+286,tingling,Reddit,,Persistent
+286,pain,Reddit,,Persistent
+286,nausea,Reddit,,Persistent
+286,pain,Reddit,,Persistent
+286,pain,Reddit,,Persistent
+286,pain,Reddit,,Persistent
+287,headache,Reddit,,Recovery
+287,dizziness,Reddit,,Recovery
+287,sleep,Reddit,,Recovery
+287,shortness of breath,Reddit,,Recovery
+288,anxiety,Reddit,,Recovery
+289,brain fog,Reddit,mild,Recovery
+289,fatigue,Reddit,mild,Recovery
+289,nausea,Reddit,mild,Recovery
+290,nausea,Reddit,,Recovery
+290,shortness of breath,Reddit,,Recovery
+291,shortness of breath,Reddit,,Recovery
+292,shortness of breath,Reddit,,Unclear
+293,shortness of breath,Reddit,,Recovery
+293,headache,Reddit,,Recovery
+294,shortness of breath,Reddit,,Unclear
+295,shortness of breath,Reddit,,Unclear
+295,dizziness,Reddit,,Unclear
+296,shortness of breath,Reddit,,Unclear
+296,shortness of breath,Reddit,,Unclear
+297,shortness of breath,Reddit,,Recovery
+299,fatigue,Reddit,,Unclear
+302,tingling,Reddit,,Unclear
+302,numb,Reddit,,Unclear
+302,brain fog,Reddit,,Unclear
+303,shortness of breath,Reddit,,Recovery
+303,migraine,Reddit,,Recovery
+303,pain,Reddit,,Recovery
+303,fatigue,Reddit,,Recovery
+304,shortness of breath,Reddit,extreme,Unclear
+304,shortness of breath,Reddit,extreme,Unclear
+304,anxiety,Reddit,extreme,Unclear
+305,shortness of breath,Reddit,,Unclear
+306,pain,Reddit,,Unclear
+306,pain,Reddit,,Unclear
+306,pain,Reddit,,Unclear
+306,shortness of breath,Reddit,,Unclear
+306,inflammation,Reddit,,Unclear
+307,fatigue,Reddit,,Unclear
+308,shortness of breath,Reddit,,Unclear
+309,nausea,Reddit,,Unclear
+309,numb,Reddit,,Unclear
+309,headache,Reddit,,Unclear
+309,pain,Reddit,,Unclear
+309,numb,Reddit,,Unclear
+309,pain,Reddit,,Unclear
+310,shortness of breath,Reddit,severe,Recovery
+310,shortness of breath,Reddit,mild,Recovery
+310,fatigue,Reddit,severe,Recovery
+310,fatigue,Reddit,mild,Recovery
+312,brain fog,Reddit,,Recovery
+313,shortness of breath,Reddit,,Recovery
+314,shortness of breath,Reddit,,Relapse
+314,anxiety,Reddit,,Relapse
+315,fatigue,Reddit,,Recovery
+315,inflammation,Reddit,,Recovery
+315,inflammation,Reddit,,Recovery
+316,shortness of breath,Reddit,,Relapse
+316,numb,Reddit,,Relapse
+316,dizziness,Reddit,,Relapse
+317,shortness of breath,Reddit,,Unclear
+318,pain,Reddit,,Relapse
+318,shortness of breath,Reddit,,Relapse
+319,shortness of breath,Reddit,mild,Recovery
+319,shortness of breath,Reddit,moderate,Recovery
+319,numb,Reddit,mild,Recovery
+319,numb,Reddit,moderate,Recovery
+320,shortness of breath,Reddit,,Recovery
+320,dizziness,Reddit,,Recovery
+320,shortness of breath,Reddit,,Recovery
+321,fatigue,Reddit,mild,Recovery
+321,fatigue,Reddit,severe,Recovery
+321,malaise,Reddit,mild,Recovery
+321,malaise,Reddit,severe,Recovery
+321,brain fog,Reddit,mild,Recovery
+321,brain fog,Reddit,severe,Recovery
+321,fatigue,Reddit,mild,Recovery
+321,fatigue,Reddit,severe,Recovery
+321,malaise,Reddit,mild,Recovery
+321,malaise,Reddit,severe,Recovery
+321,fatigue,Reddit,mild,Recovery
+321,fatigue,Reddit,severe,Recovery
+321,brain fog,Reddit,mild,Recovery
+321,brain fog,Reddit,severe,Recovery
+321,fatigue,Reddit,mild,Recovery
+321,fatigue,Reddit,severe,Recovery
+321,shortness of breath,Reddit,mild,Recovery
+321,shortness of breath,Reddit,severe,Recovery
+321,malaise,Reddit,mild,Recovery
+321,malaise,Reddit,severe,Recovery
+321,pain,Reddit,mild,Recovery
+321,pain,Reddit,severe,Recovery
+322,shortness of breath,Reddit,,Recovery
+322,shortness of breath,Reddit,,Recovery
+324,headache,Reddit,,Persistent
+324,fatigue,Reddit,,Persistent
+324,fatigue,Reddit,,Persistent
+324,fatigue,Reddit,,Persistent
+324,headache,Reddit,,Persistent
+325,shortness of breath,Reddit,,Recovery
+326,shortness of breath,Reddit,,Recovery
+327,pain,Reddit,,Unclear
+327,pain,Reddit,,Unclear
+327,fatigue,Reddit,,Unclear
+327,anxiety,Reddit,,Unclear
+327,depression,Reddit,,Unclear
+328,shortness of breath,Reddit,,Unclear
+329,shortness of breath,Reddit,severe,Recovery
+329,fatigue,Reddit,severe,Recovery
+329,fatigue,Reddit,severe,Recovery
+329,malaise,Reddit,severe,Recovery
+329,shortness of breath,Reddit,severe,Recovery
+329,fatigue,Reddit,severe,Recovery
+330,fatigue,Reddit,,Persistent
+330,fatigue,Reddit,,Persistent
+330,fatigue,Reddit,,Persistent
+330,fatigue,Reddit,,Persistent
+330,anxiety,Reddit,,Persistent
+330,nausea,Reddit,,Persistent
+331,pain,Reddit,,Unclear
+331,pain,Reddit,,Unclear
+331,pain,Reddit,,Unclear
+331,pain,Reddit,,Unclear
+331,shortness of breath,Reddit,,Unclear
+332,shortness of breath,Reddit,,Recovery
+332,fatigue,Reddit,,Recovery
+333,shortness of breath,Reddit,,Recovery
+334,shortness of breath,Reddit,,Recovery
+335,pain,Reddit,,Recovery
+336,pain,Reddit,,Unclear
+336,pain,Reddit,,Unclear
+336,pain,Reddit,,Unclear
+336,shortness of breath,Reddit,,Unclear
+336,pain,Reddit,,Unclear
+336,inflammation,Reddit,,Unclear
+337,fatigue,Reddit,,Unclear
+337,headache,Reddit,,Unclear
+337,shortness of breath,Reddit,,Unclear
+337,fatigue,Reddit,,Unclear
+340,shortness of breath,Reddit,severe,Unclear
+340,pain,Reddit,severe,Unclear
+340,pain,Reddit,severe,Unclear
+340,shortness of breath,Reddit,severe,Unclear
+340,dizziness,Reddit,severe,Unclear
+340,pain,Reddit,severe,Unclear
+340,pain,Reddit,severe,Unclear
+340,headache,Reddit,severe,Unclear
+340,pain,Reddit,severe,Unclear
+341,pain,Reddit,,Recovery
+341,shortness of breath,Reddit,,Recovery
+342,shortness of breath,Reddit,,Unclear
+343,shortness of breath,Reddit,,Recovery
+343,inflammation,Reddit,,Recovery
+343,shortness of breath,Reddit,,Recovery
+344,shortness of breath,Reddit,,Unclear
+344,headache,Reddit,,Unclear
+344,shortness of breath,Reddit,,Unclear
+345,headache,Reddit,,Unclear
+345,shortness of breath,Reddit,,Unclear
+346,fatigue,Reddit,,Relapse
+346,malaise,Reddit,,Relapse
+346,malaise,Reddit,,Relapse
+346,fatigue,Reddit,,Relapse
+346,malaise,Reddit,,Relapse
+346,malaise,Reddit,,Relapse
+346,malaise,Reddit,,Relapse
+346,fatigue,Reddit,,Relapse
+348,headache,Reddit,,Relapse
+348,headache,Reddit,,Relapse
+349,fatigue,Reddit,,Unclear
+349,dizziness,Reddit,,Unclear
+351,pain,Reddit,,Relapse
+352,fatigue,Reddit,,Recovery
+352,fatigue,Reddit,,Recovery
+352,sleep,Reddit,,Recovery
+353,dizziness,Reddit,,Unclear
+354,anxiety,Reddit,,Recovery
+356,numb,Reddit,,Relapse
+356,numb,Reddit,,Relapse
+356,numb,Reddit,,Relapse
+357,headache,Reddit,,Unclear
+358,dizziness,Reddit,,Unclear
+359,anxiety,Reddit,,Persistent
+359,migraine,Reddit,,Persistent
+359,fatigue,Reddit,,Persistent
+359,tingling,Reddit,,Persistent
+359,tingling,Reddit,,Persistent
+359,fatigue,Reddit,,Persistent
+359,fatigue,Reddit,,Persistent
+360,dizziness,Reddit,,Unclear
+361,headache,Reddit,,Recovery
+361,fatigue,Reddit,,Recovery
+362,anxiety,Reddit,,Recovery
+363,depression,Reddit,severe,Recovery
+363,pain,Reddit,severe,Recovery
+363,pain,Reddit,severe,Recovery
+364,pain,Reddit,,Recovery
+364,headache,Reddit,,Recovery
+364,pain,Reddit,,Recovery
+364,pain,Reddit,,Recovery
+367,pain,Reddit,severe,Relapse
+367,pain,Reddit,severe,Relapse
+370,fatigue,Reddit,,Unclear
+371,fatigue,Reddit,,Recovery
+373,pain,Reddit,,Unclear
+373,pain,Reddit,,Unclear
+373,pain,Reddit,,Unclear
+373,pain,Reddit,,Unclear
+373,dizziness,Reddit,,Unclear
+374,pain,Reddit,,Persistent
+378,fatigue,Reddit,,Recovery
+381,pain,Reddit,,Recovery
+382,anxiety,Reddit,severe,Unclear
+383,fatigue,Reddit,mild,Persistent
+384,pain,Reddit,severe,Unclear
+384,headache,Reddit,severe,Unclear
+384,fatigue,Reddit,severe,Unclear
+385,brain fog,Reddit,,Recovery
+385,anxiety,Reddit,,Recovery
+385,brain fog,Reddit,,Recovery
+385,anxiety,Reddit,,Recovery
+386,headache,Reddit,,Recovery
+386,brain fog,Reddit,,Recovery
+386,headache,Reddit,,Recovery
+387,panic attacks,Reddit,,Recovery
+391,migraine,Reddit,moderate,Relapse
+392,dizziness,Reddit,,Recovery
+394,pain,Reddit,,Recovery
+394,pain,Reddit,,Recovery
+394,pain,Reddit,,Recovery
+394,dizziness,Reddit,,Recovery
+394,brain fog,Reddit,,Recovery
+395,pain,Reddit,,Recovery
+396,fatigue,Reddit,,Unclear
+396,brain fog,Reddit,,Unclear
+397,fatigue,Reddit,,Recovery
+397,migraine,Reddit,,Recovery
+397,migraine,Reddit,,Recovery
+397,headache,Reddit,,Recovery
+397,fatigue,Reddit,,Recovery
+398,panic attacks,Reddit,,Persistent
+398,sleep,Reddit,,Persistent
+399,pain,Reddit,,Recovery
+400,panic attacks,Reddit,,Recovery
+400,pain,Reddit,,Recovery
+403,migraine,Reddit,,Unclear
+403,dizziness,Reddit,,Unclear
+403,headache,Reddit,,Unclear
+404,pain,Reddit,severe,Recovery
+404,pain,Reddit,severe,Recovery
+404,nausea,Reddit,severe,Recovery
+404,dizziness,Reddit,severe,Recovery
+404,pain,Reddit,severe,Recovery
+404,pain,Reddit,severe,Recovery
+405,dizziness,Reddit,extreme,Unclear
+406,depression,Reddit,severe,Recovery
+408,nausea,Reddit,,Persistent
+408,pain,Reddit,,Persistent
+408,pain,Reddit,,Persistent
+408,dizziness,Reddit,,Persistent
+408,pain,Reddit,,Persistent
+408,nausea,Reddit,,Persistent
+409,fatigue,Reddit,,Recovery
+410,pain,Reddit,mild,Unclear
+410,numb,Reddit,mild,Unclear
+410,nausea,Reddit,mild,Unclear
+410,numb,Reddit,mild,Unclear
+411,migraine,Reddit,,Unclear
+412,pain,Reddit,,Unclear
+415,brain fog,Reddit,,Recovery
+416,fatigue,Reddit,severe,Persistent
+416,brain fog,Reddit,severe,Persistent
+418,brain fog,Reddit,,Recovery
+419,brain fog,Reddit,,Persistent
+421,fatigue,Reddit,,Unclear
+422,fatigue,Reddit,mild,Unclear
+422,migraine,Reddit,mild,Unclear
+422,brain fog,Reddit,mild,Unclear
+422,fatigue,Reddit,mild,Unclear
+422,anxiety,Reddit,mild,Unclear
+423,headache,Reddit,,Unclear
+426,sleep,Reddit,mild,Recovery
+426,sleep,Reddit,extreme,Recovery
+426,sleep,Reddit,mild,Recovery
+426,sleep,Reddit,extreme,Recovery
+426,fatigue,Reddit,mild,Recovery
+426,fatigue,Reddit,extreme,Recovery
+427,sleep,Reddit,mild,Unclear
+427,fatigue,Reddit,mild,Unclear
+427,brain fog,Reddit,mild,Unclear
+428,fatigue,Reddit,,Recovery
+431,brain fog,Reddit,,Unclear
+432,sleep,Reddit,,Unclear
+432,sleep,Reddit,,Unclear
+432,sleep,Reddit,,Unclear
+432,pain,Reddit,,Unclear
+432,pain,Reddit,,Unclear
+432,headache,Reddit,,Unclear
+432,fatigue,Reddit,,Unclear
+432,fatigue,Reddit,,Unclear
+432,fatigue,Reddit,,Unclear
+432,fatigue,Reddit,,Unclear
+432,fatigue,Reddit,,Unclear
+433,pain,Reddit,,Recovery
+434,fatigue,Reddit,,Recovery
+434,fatigue,Reddit,,Recovery
+434,brain fog,Reddit,,Recovery
+434,brain fog,Reddit,,Recovery
+434,brain fog,Reddit,,Recovery
+434,brain fog,Reddit,,Recovery
+435,brain fog,Reddit,severe,Unclear
+435,tingling,Reddit,severe,Unclear
+435,pain,Reddit,severe,Unclear
+435,pain,Reddit,severe,Unclear
+435,pain,Reddit,severe,Unclear
+435,pain,Reddit,severe,Unclear
+435,numb,Reddit,severe,Unclear
+435,panic attacks,Reddit,severe,Unclear
+435,nausea,Reddit,severe,Unclear
+435,fatigue,Reddit,severe,Unclear
+435,brain fog,Reddit,severe,Unclear
+437,headache,Reddit,severe,Recovery
+437,migraine,Reddit,severe,Recovery
+437,malaise,Reddit,severe,Recovery
+437,pain,Reddit,severe,Recovery
+437,pain,Reddit,severe,Recovery
+437,pain,Reddit,severe,Recovery
+437,headache,Reddit,severe,Recovery
+437,migraine,Reddit,severe,Recovery
+437,pain,Reddit,severe,Recovery
+438,brain fog,Reddit,,Recovery
+438,headache,Reddit,,Recovery
+438,pain,Reddit,,Recovery
+441,headache,Reddit,severe,Persistent
+442,brain fog,Reddit,,Recovery
+443,sleep,Reddit,,Recovery
+443,sleep,Reddit,,Recovery
+443,brain fog,Reddit,,Recovery
+443,dizziness,Reddit,,Recovery
+446,brain fog,Reddit,severe,Recovery
+446,depression,Reddit,severe,Recovery
+446,anxiety,Reddit,severe,Recovery
+446,panic attacks,Reddit,severe,Recovery
+447,inflammation,Reddit,,Recovery
+447,fatigue,Reddit,,Recovery
+447,fatigue,Reddit,,Recovery
+449,pain,Reddit,,Unclear
+449,pain,Reddit,,Unclear
+449,pain,Reddit,,Unclear
+449,pain,Reddit,,Unclear
+450,fatigue,Reddit,,Recovery
+451,brain fog,Reddit,,Recovery
+451,fatigue,Reddit,,Recovery
+451,brain fog,Reddit,,Recovery
+451,inflammation,Reddit,,Recovery
+453,headache,Reddit,,Recovery
+453,numb,Reddit,,Recovery
+454,depression,Reddit,,Relapse
+454,depression,Reddit,,Relapse
+454,anxiety,Reddit,,Relapse
+454,anxiety,Reddit,,Relapse
+455,brain fog,Reddit,,Recovery
+455,headache,Reddit,,Recovery
+455,pain,Reddit,,Recovery
+456,headache,Reddit,,Recovery
+457,headache,Reddit,,Recovery
+457,fatigue,Reddit,,Recovery
+457,migraine,Reddit,,Recovery
+463,brain fog,Reddit,,Recovery
+463,headache,Reddit,,Recovery
+463,pain,Reddit,,Recovery
+466,fatigue,Reddit,,Recovery
+467,headache,Reddit,,Unclear
+467,anxiety,Reddit,,Unclear
+468,pain,Reddit,extreme,Persistent
+468,brain fog,Reddit,extreme,Persistent
+468,pain,Reddit,extreme,Persistent
+468,malaise,Reddit,extreme,Persistent
+468,pain,Reddit,extreme,Persistent
+469,brain fog,Reddit,,Persistent
+469,inflammation,Reddit,,Persistent
+470,brain fog,Reddit,,Unclear
+472,fatigue,Reddit,,Recovery
+472,brain fog,Reddit,,Recovery
+472,fatigue,Reddit,,Recovery
+472,sleep,Reddit,,Recovery
+473,fatigue,Reddit,,Recovery
+474,brain fog,Reddit,,Unclear
+474,brain fog,Reddit,,Unclear
+475,anxiety,Reddit,,Unclear
+477,brain fog,Reddit,,Recovery
+477,headache,Reddit,,Recovery
+477,brain fog,Reddit,,Recovery
+477,headache,Reddit,,Recovery
+477,headache,Reddit,,Recovery
+477,brain fog,Reddit,,Recovery
+477,headache,Reddit,,Recovery
+477,headache,Reddit,,Recovery
+477,headache,Reddit,,Recovery
+477,brain fog,Reddit,,Recovery
+477,headache,Reddit,,Recovery
+477,headache,Reddit,,Recovery
+477,headache,Reddit,,Recovery
+478,brain fog,Reddit,,Recovery
+478,brain fog,Reddit,,Recovery
+478,headache,Reddit,,Recovery
+478,brain fog,Reddit,,Recovery
+478,headache,Reddit,,Recovery
+478,headache,Reddit,,Recovery
+478,headache,Reddit,,Recovery
+478,brain fog,Reddit,,Recovery
+478,brain fog,Reddit,,Recovery
+478,headache,Reddit,,Recovery
+478,headache,Reddit,,Recovery
+478,headache,Reddit,,Recovery
+478,brain fog,Reddit,,Recovery
+478,headache,Reddit,,Recovery
+478,headache,Reddit,,Recovery
+478,headache,Reddit,,Recovery
+478,headache,Reddit,,Recovery
+480,fatigue,Reddit,extreme,Persistent
+480,fatigue,Reddit,moderate,Persistent
+480,fatigue,Reddit,intense,Persistent
+480,pain,Reddit,extreme,Persistent
+480,pain,Reddit,moderate,Persistent
+480,pain,Reddit,intense,Persistent
+480,brain fog,Reddit,extreme,Persistent
+480,brain fog,Reddit,moderate,Persistent
+480,brain fog,Reddit,intense,Persistent
+480,nausea,Reddit,extreme,Persistent
+480,nausea,Reddit,moderate,Persistent
+480,nausea,Reddit,intense,Persistent
+480,fatigue,Reddit,extreme,Persistent
+480,fatigue,Reddit,moderate,Persistent
+480,fatigue,Reddit,intense,Persistent
+480,sleep,Reddit,extreme,Persistent
+480,sleep,Reddit,moderate,Persistent
+480,sleep,Reddit,intense,Persistent
+480,nausea,Reddit,extreme,Persistent
+480,nausea,Reddit,moderate,Persistent
+480,nausea,Reddit,intense,Persistent
+483,brain fog,Reddit,,Recovery
+485,brain fog,Reddit,severe,Recovery
+485,brain fog,Reddit,moderate,Recovery
+485,headache,Reddit,severe,Recovery
+485,headache,Reddit,moderate,Recovery
+485,brain fog,Reddit,severe,Recovery
+485,brain fog,Reddit,moderate,Recovery
+485,brain fog,Reddit,severe,Recovery
+485,brain fog,Reddit,moderate,Recovery
+486,depression,Reddit,,Persistent
+487,fatigue,Reddit,severe,Recovery
+487,depression,Reddit,severe,Recovery
+487,anxiety,Reddit,severe,Recovery
+489,brain fog,Reddit,,Recovery
+490,headache,Reddit,,Recovery
+490,fatigue,Reddit,,Recovery
+490,shortness of breath,Reddit,,Recovery
+493,sleep,Reddit,,Unclear
+494,fatigue,Reddit,,Recovery
+494,fatigue,Reddit,,Recovery
+494,inflammation,Reddit,,Recovery
+494,brain fog,Reddit,,Recovery
+494,pain,Reddit,,Recovery
+0,fatigue,Reddit,,Recovery
+0,anxiety,Reddit,,Recovery
+0,fatigue,Reddit,,Recovery
+0,sleep,Reddit,,Recovery
+0,dizziness,Reddit,,Recovery
+0,pain,Reddit,,Recovery
+0,fatigue,Reddit,,Recovery
+1,brain fog,Reddit,,Recovery
+2,fatigue,Reddit,,Recovery
+2,brain fog,Reddit,,Recovery
+5,anxiety,Reddit,,Persistent
+7,fatigue,Reddit,,Recovery
+7,malaise,Reddit,,Recovery
+7,headache,Reddit,,Recovery
+7,brain fog,Reddit,,Recovery
+7,fatigue,Reddit,,Recovery
+7,pain,Reddit,,Recovery
+7,pain,Reddit,,Recovery
+8,inflammation,Reddit,,Recovery
+9,brain fog,Reddit,severe,Recovery
+9,depression,Reddit,severe,Recovery
+10,depression,Reddit,,Unclear
+10,brain fog,Reddit,,Unclear
+10,brain fog,Reddit,,Unclear
+11,fatigue,Reddit,,Recovery
+13,anxiety,Reddit,severe,Unclear
+13,depression,Reddit,severe,Unclear
+14,brain fog,Reddit,,Recovery
+14,brain fog,Reddit,,Recovery
+14,brain fog,Reddit,,Recovery
+17,sleep,Reddit,,Relapse
+17,brain fog,Reddit,,Relapse
+17,fatigue,Reddit,,Relapse
+18,brain fog,Reddit,,Unclear
+20,fatigue,Reddit,,Recovery
+20,shortness of breath,Reddit,,Recovery
+22,sleep,Reddit,intense,Recovery
+22,pain,Reddit,intense,Recovery
+22,headache,Reddit,intense,Recovery
+24,brain fog,Reddit,,Unclear
+27,fatigue,Reddit,severe,Recovery
+27,fatigue,Reddit,mild,Recovery
+27,pain,Reddit,severe,Recovery
+27,pain,Reddit,mild,Recovery
+27,fatigue,Reddit,severe,Recovery
+27,fatigue,Reddit,mild,Recovery
+27,pain,Reddit,severe,Recovery
+27,pain,Reddit,mild,Recovery
+27,fatigue,Reddit,severe,Recovery
+27,fatigue,Reddit,mild,Recovery
+28,brain fog,Reddit,,Recovery
+28,sleep,Reddit,,Recovery
+29,fatigue,Reddit,,Recovery
+29,fatigue,Reddit,,Recovery
+29,fatigue,Reddit,,Recovery
+29,fatigue,Reddit,,Recovery
+31,brain fog,Reddit,,Persistent
+32,sleep,Reddit,severe,Recovery
+32,sleep,Reddit,severe,Recovery
+32,brain fog,Reddit,severe,Recovery
+33,fatigue,Reddit,,Unclear
+33,fatigue,Reddit,,Unclear
+33,fatigue,Reddit,,Unclear
+34,pain,Reddit,,Relapse
+34,brain fog,Reddit,,Relapse
+34,headache,Reddit,,Relapse
+35,brain fog,Reddit,severe,Relapse
+41,fatigue,Reddit,,Unclear
+41,fatigue,Reddit,,Unclear
+41,fatigue,Reddit,,Unclear
+41,fatigue,Reddit,,Unclear
+42,dizziness,Reddit,severe,Unclear
+44,headache,Reddit,,Unclear
+44,headache,Reddit,,Unclear
+44,fatigue,Reddit,,Unclear
+44,brain fog,Reddit,,Unclear
+44,headache,Reddit,,Unclear
+45,inflammation,Reddit,,Unclear
+46,depression,Reddit,,Unclear
+46,anxiety,Reddit,,Unclear
+47,brain fog,Reddit,,Unclear
+51,brain fog,Reddit,,Relapse
+51,brain fog,Reddit,,Relapse
+51,brain fog,Reddit,,Relapse
+52,brain fog,Reddit,,Unclear
+53,brain fog,Reddit,,Unclear
+54,anxiety,Reddit,,Unclear
+54,fatigue,Reddit,,Unclear
+55,anxiety,Reddit,severe,Recovery
+56,pain,Reddit,,Recovery
+58,migraine,Reddit,,Persistent
+58,pain,Reddit,,Persistent
+58,migraine,Reddit,,Persistent
+58,migraine,Reddit,,Persistent
+58,fatigue,Reddit,,Persistent
+58,migraine,Reddit,,Persistent
+58,fatigue,Reddit,,Persistent
+58,pain,Reddit,,Persistent
+60,inflammation,Reddit,,Persistent
+60,inflammation,Reddit,,Persistent
+61,pain,Reddit,,Recovery
+62,inflammation,Reddit,,Persistent
+65,pain,Reddit,severe,Recovery
+65,anxiety,Reddit,severe,Recovery
+65,depression,Reddit,severe,Recovery
+65,brain fog,Reddit,severe,Recovery
+65,headache,Reddit,severe,Recovery
+65,pain,Reddit,severe,Recovery
+65,inflammation,Reddit,severe,Recovery
+65,inflammation,Reddit,severe,Recovery
+65,inflammation,Reddit,severe,Recovery
+65,inflammation,Reddit,severe,Recovery
+67,shortness of breath,Reddit,,Recovery
+68,shortness of breath,Reddit,mild,Recovery
+69,fatigue,Reddit,,Recovery
+69,fatigue,Reddit,,Recovery
+69,fatigue,Reddit,,Recovery
+69,fatigue,Reddit,,Recovery
+70,fatigue,Reddit,,Recovery
+70,pain,Reddit,,Recovery
+70,depression,Reddit,,Recovery
+70,anxiety,Reddit,,Recovery
+70,brain fog,Reddit,,Recovery
+71,brain fog,Reddit,severe,Recovery
+71,depression,Reddit,severe,Recovery
+71,pain,Reddit,severe,Recovery
+71,inflammation,Reddit,severe,Recovery
+71,fatigue,Reddit,severe,Recovery
+71,nausea,Reddit,severe,Recovery
+72,sleep,Reddit,,Recovery
+72,fatigue,Reddit,,Recovery
+73,brain fog,Reddit,,Unclear
+73,brain fog,Reddit,,Unclear
+74,anxiety,Reddit,extreme,Recovery
+75,pain,Reddit,severe,Recovery
+75,pain,Reddit,severe,Recovery
+75,brain fog,Reddit,severe,Recovery
+76,brain fog,Reddit,mild,Persistent
+77,fatigue,Reddit,,Persistent
+78,brain fog,Reddit,,Unclear
+80,brain fog,Reddit,,Unclear
+82,fatigue,Reddit,,Unclear
+84,shortness of breath,Reddit,,Recovery
+84,fatigue,Reddit,,Recovery
+84,headache,Reddit,,Recovery
+84,brain fog,Reddit,,Recovery
+84,brain fog,Reddit,,Recovery
+85,pain,Reddit,extreme,Recovery
+86,fatigue,Reddit,,Recovery
+86,fatigue,Reddit,,Recovery
+86,fatigue,Reddit,,Recovery
+86,fatigue,Reddit,,Recovery
+87,brain fog,Reddit,,Recovery
+87,brain fog,Reddit,,Recovery
+89,brain fog,Reddit,,Persistent
+89,anxiety,Reddit,,Persistent
+89,depression,Reddit,,Persistent
+90,fatigue,Reddit,,Recovery
+90,headache,Reddit,,Recovery
+90,nausea,Reddit,,Recovery
+91,sleep,Reddit,mild,Recovery
+91,sleep,Reddit,severe,Recovery
+91,sleep,Reddit,mild,Recovery
+91,sleep,Reddit,severe,Recovery
+95,sleep,Reddit,moderate,Relapse
+95,sleep,Reddit,mild,Relapse
+97,brain fog,Reddit,,Persistent
+99,fatigue,Reddit,,Relapse
+100,fatigue,Reddit,,Relapse
+101,fatigue,Reddit,,Unclear
+102,fatigue,Reddit,,Persistent
+104,tingling,Reddit,severe,Persistent
+104,anxiety,Reddit,severe,Persistent
+104,tingling,Reddit,severe,Persistent
+104,tingling,Reddit,severe,Persistent
+104,fatigue,Reddit,severe,Persistent
+105,fatigue,Reddit,,Unclear
+107,fatigue,Reddit,,Recovery
+108,fatigue,Reddit,,Recovery
+109,fatigue,Reddit,,Persistent
+110,fatigue,Reddit,,Relapse
+112,fatigue,Reddit,mild,Recovery
+113,fatigue,Reddit,,Relapse
+113,fatigue,Reddit,,Relapse
+113,fatigue,Reddit,,Relapse
+115,fatigue,Reddit,,Unclear
+116,pain,Reddit,,Unclear
+116,fatigue,Reddit,,Unclear
+117,fatigue,Reddit,,Relapse
+117,fatigue,Reddit,,Relapse
+118,fatigue,Reddit,severe,Relapse
+119,anxiety,Reddit,mild,Unclear
+119,anxiety,Reddit,severe,Unclear
+119,sleep,Reddit,mild,Unclear
+119,sleep,Reddit,severe,Unclear
+119,fatigue,Reddit,mild,Unclear
+119,fatigue,Reddit,severe,Unclear
+119,fatigue,Reddit,mild,Unclear
+119,fatigue,Reddit,severe,Unclear
+120,fatigue,Reddit,severe,Recovery
+120,shortness of breath,Reddit,severe,Recovery
+120,anxiety,Reddit,severe,Recovery
+120,sleep,Reddit,severe,Recovery
+120,sleep,Reddit,severe,Recovery
+120,fatigue,Reddit,severe,Recovery
+121,fatigue,Reddit,,Recovery
+123,shortness of breath,Reddit,severe,Unclear
+123,dizziness,Reddit,severe,Unclear
+124,tingling,Reddit,,Unclear
+124,tingling,Reddit,,Unclear
+125,fatigue,Reddit,,Unclear
+126,fatigue,Reddit,,Unclear
+126,fatigue,Reddit,,Unclear
+128,fatigue,Reddit,severe,Recovery
+128,fatigue,Reddit,severe,Recovery
+129,fatigue,Reddit,,Unclear
+129,fatigue,Reddit,,Unclear
+129,fatigue,Reddit,,Unclear
+130,fatigue,Reddit,,Unclear
+130,fatigue,Reddit,,Unclear
+131,fatigue,Reddit,,Unclear
+132,nausea,Reddit,,Unclear
+133,pain,Reddit,,Persistent
+134,dizziness,Reddit,,Relapse
+134,pain,Reddit,,Relapse
+134,fatigue,Reddit,,Relapse
+135,fatigue,Reddit,,Unclear
+136,fatigue,Reddit,,Recovery
+137,fatigue,Reddit,,Relapse
+138,pain,Reddit,severe,Recovery
+138,pain,Reddit,mild,Recovery
+138,pain,Reddit,severe,Recovery
+138,pain,Reddit,mild,Recovery
+138,fatigue,Reddit,severe,Recovery
+138,fatigue,Reddit,mild,Recovery
+138,pain,Reddit,severe,Recovery
+138,pain,Reddit,mild,Recovery
+138,pain,Reddit,severe,Recovery
+138,pain,Reddit,mild,Recovery
+138,shortness of breath,Reddit,severe,Recovery
+138,shortness of breath,Reddit,mild,Recovery
+138,inflammation,Reddit,severe,Recovery
+138,inflammation,Reddit,mild,Recovery
+139,shortness of breath,Reddit,,Unclear
+140,fatigue,Reddit,,Unclear
+140,pain,Reddit,,Unclear
+141,fatigue,Reddit,,Recovery
+141,fatigue,Reddit,,Recovery
+141,fatigue,Reddit,,Recovery
+141,fatigue,Reddit,,Recovery
+141,fatigue,Reddit,,Recovery
+142,fatigue,Reddit,,Unclear
+142,fatigue,Reddit,,Unclear
+143,fatigue,Reddit,,Recovery
+144,fatigue,Reddit,mild,Recovery
+145,fatigue,Reddit,,Recovery
+147,fatigue,Reddit,,Relapse
+147,fatigue,Reddit,,Relapse
+147,fatigue,Reddit,,Relapse
+149,fatigue,Reddit,,Relapse
+150,pain,Reddit,severe,Recovery
+150,pain,Reddit,extreme,Recovery
+151,pain,Reddit,,Relapse
+151,pain,Reddit,,Relapse
+151,pain,Reddit,,Relapse
+151,pain,Reddit,,Relapse
+152,fatigue,Reddit,,Unclear
+153,fatigue,Reddit,,Relapse
+154,nausea,Reddit,mild,Recovery
+154,pain,Reddit,mild,Recovery
+155,anxiety,Reddit,moderate,Relapse
+155,anxiety,Reddit,severe,Relapse
+155,sleep,Reddit,moderate,Relapse
+155,sleep,Reddit,severe,Relapse
+155,sleep,Reddit,moderate,Relapse
+155,sleep,Reddit,severe,Relapse
+155,fatigue,Reddit,moderate,Relapse
+155,fatigue,Reddit,severe,Relapse
+156,anxiety,Reddit,severe,Persistent
+157,pain,Reddit,,Recovery
+157,shortness of breath,Reddit,,Recovery
+157,pain,Reddit,,Recovery
+157,pain,Reddit,,Recovery
+157,nausea,Reddit,,Recovery
+157,migraine,Reddit,,Recovery
+158,fatigue,Reddit,,Unclear
+158,fatigue,Reddit,,Unclear
+159,fatigue,Reddit,severe,Recovery
+159,fatigue,Reddit,moderate,Recovery
+159,fatigue,Reddit,mild,Recovery
+159,fatigue,Reddit,severe,Recovery
+159,fatigue,Reddit,moderate,Recovery
+159,fatigue,Reddit,mild,Recovery
+160,anxiety,Reddit,,Recovery
+160,anxiety,Reddit,,Recovery
+160,migraine,Reddit,,Recovery
+160,pain,Reddit,,Recovery
+160,fatigue,Reddit,,Recovery
+162,anxiety,Reddit,,Recovery
+162,depression,Reddit,,Recovery
+162,sleep,Reddit,,Recovery
+162,pain,Reddit,,Recovery
+162,shortness of breath,Reddit,,Recovery
+162,pain,Reddit,,Recovery
+177,pain,Reddit,mild,Unclear
+177,nausea,Reddit,mild,Unclear
+177,pain,Reddit,mild,Unclear
+177,nausea,Reddit,mild,Unclear
+177,nausea,Reddit,mild,Unclear
+177,pain,Reddit,mild,Unclear
+185,shortness of breath,Reddit,,Recovery
+186,anxiety,Reddit,,Unclear
+187,pain,Reddit,,Unclear
+189,fatigue,Reddit,,Unclear
+192,inflammation,Reddit,,Recovery
+192,inflammation,Reddit,,Recovery
+197,fatigue,Reddit,,Unclear
+198,anxiety,Reddit,,Recovery
+198,pain,Reddit,,Recovery
+201,pain,Reddit,severe,Unclear
+209,headache,Reddit,,Recovery
+209,anxiety,Reddit,,Recovery
+209,anxiety,Reddit,,Recovery
+211,nausea,Reddit,mild,Recovery
+211,nausea,Reddit,mild,Recovery
+211,nausea,Reddit,mild,Recovery
+211,fatigue,Reddit,mild,Recovery
+211,dizziness,Reddit,mild,Recovery
+211,fatigue,Reddit,mild,Recovery
+211,dizziness,Reddit,mild,Recovery
+211,panic attacks,Reddit,mild,Recovery
+215,pain,Reddit,mild,Persistent
+215,pain,Reddit,intense,Persistent
+215,tingling,Reddit,mild,Persistent
+215,tingling,Reddit,intense,Persistent
+215,tingling,Reddit,mild,Persistent
+215,tingling,Reddit,intense,Persistent
+215,numb,Reddit,mild,Persistent
+215,numb,Reddit,intense,Persistent
+216,headache,Reddit,,Unclear
+220,dizziness,Reddit,,Recovery
+223,pain,Reddit,,Unclear
+223,pain,Reddit,,Unclear
+223,pain,Reddit,,Unclear
+227,shortness of breath,Reddit,,Unclear
+227,shortness of breath,Reddit,,Unclear
+227,inflammation,Reddit,,Unclear
+228,sleep,Reddit,mild,Unclear
+228,anxiety,Reddit,mild,Unclear
+230,pain,Reddit,,Unclear
+230,tingling,Reddit,,Unclear
+231,anxiety,Reddit,extreme,Recovery
+240,dizziness,Reddit,,Recovery
+241,inflammation,Reddit,,Unclear
+241,dizziness,Reddit,,Unclear
+241,fatigue,Reddit,,Unclear
+242,fatigue,Reddit,mild,Recovery
+248,inflammation,Reddit,,Recovery
+248,pain,Reddit,,Recovery
+251,pain,Reddit,,Recovery
+253,inflammation,Reddit,,Recovery
+253,anxiety,Reddit,,Recovery
+256,malaise,Reddit,,Unclear
+256,fatigue,Reddit,,Unclear
+256,migraine,Reddit,,Unclear
+257,pain,Reddit,,Recovery
+262,inflammation,Reddit,,Unclear
+263,pain,Reddit,,Recovery
+263,pain,Reddit,,Recovery
+263,fatigue,Reddit,,Recovery
+263,brain fog,Reddit,,Recovery
+265,fatigue,Reddit,mild,Relapse
+265,anxiety,Reddit,mild,Relapse
+265,fatigue,Reddit,mild,Relapse
+265,anxiety,Reddit,mild,Relapse
+266,sleep,Reddit,,Persistent
+268,headache,Reddit,severe,Recovery
+268,pain,Reddit,severe,Recovery
+269,shortness of breath,Reddit,,Unclear
+271,shortness of breath,Reddit,,Relapse
+271,pain,Reddit,,Relapse
+272,shortness of breath,Reddit,,Unclear
+273,shortness of breath,Reddit,,Recovery
+275,fatigue,Reddit,,Unclear
+275,tingling,Reddit,,Unclear
+276,sleep,Reddit,severe,Recovery
+276,migraine,Reddit,severe,Recovery
+276,pain,Reddit,severe,Recovery
+276,migraine,Reddit,severe,Recovery
+276,shortness of breath,Reddit,severe,Recovery
+276,pain,Reddit,severe,Recovery
+277,fatigue,Reddit,,Unclear
+277,shortness of breath,Reddit,,Unclear
+278,fatigue,Reddit,,Recovery
+279,shortness of breath,Reddit,,Recovery
+280,fatigue,Reddit,,Persistent
+280,shortness of breath,Reddit,,Persistent
+280,pain,Reddit,,Persistent
+281,shortness of breath,Reddit,,Persistent
+281,fatigue,Reddit,,Persistent
+282,pain,Reddit,,Persistent
+282,migraine,Reddit,,Persistent
+282,pain,Reddit,,Persistent
+282,pain,Reddit,,Persistent
+283,shortness of breath,Reddit,,Recovery
+283,pain,Reddit,,Recovery
+284,panic attacks,Reddit,,Recovery
+284,brain fog,Reddit,,Recovery
+284,panic attacks,Reddit,,Recovery
+284,shortness of breath,Reddit,,Recovery
+284,depression,Reddit,,Recovery
+284,panic attacks,Reddit,,Recovery
+284,panic attacks,Reddit,,Recovery
+284,numb,Reddit,,Recovery
+284,fatigue,Reddit,,Recovery
+284,panic attacks,Reddit,,Recovery
+284,panic attacks,Reddit,,Recovery
+284,panic attacks,Reddit,,Recovery
+285,shortness of breath,Reddit,,Relapse
+285,shortness of breath,Reddit,,Relapse
+286,pain,Reddit,,Persistent
+286,brain fog,Reddit,,Persistent
+286,tingling,Reddit,,Persistent
+286,pain,Reddit,,Persistent
+286,nausea,Reddit,,Persistent
+286,pain,Reddit,,Persistent
+286,pain,Reddit,,Persistent
+286,pain,Reddit,,Persistent
+287,headache,Reddit,,Recovery
+287,dizziness,Reddit,,Recovery
+287,sleep,Reddit,,Recovery
+287,shortness of breath,Reddit,,Recovery
+288,anxiety,Reddit,,Recovery
+289,brain fog,Reddit,mild,Recovery
+289,fatigue,Reddit,mild,Recovery
+289,nausea,Reddit,mild,Recovery
+290,nausea,Reddit,,Recovery
+290,shortness of breath,Reddit,,Recovery
+291,shortness of breath,Reddit,,Recovery
+292,shortness of breath,Reddit,,Unclear
+293,shortness of breath,Reddit,,Recovery
+293,headache,Reddit,,Recovery
+294,shortness of breath,Reddit,,Unclear
+295,shortness of breath,Reddit,,Unclear
+295,dizziness,Reddit,,Unclear
+296,shortness of breath,Reddit,,Unclear
+296,shortness of breath,Reddit,,Unclear
+297,shortness of breath,Reddit,,Recovery
+299,fatigue,Reddit,,Unclear
+302,tingling,Reddit,,Unclear
+302,numb,Reddit,,Unclear
+302,brain fog,Reddit,,Unclear
+303,shortness of breath,Reddit,,Recovery
+303,migraine,Reddit,,Recovery
+303,pain,Reddit,,Recovery
+303,fatigue,Reddit,,Recovery
+304,shortness of breath,Reddit,extreme,Unclear
+304,shortness of breath,Reddit,extreme,Unclear
+304,anxiety,Reddit,extreme,Unclear
+305,shortness of breath,Reddit,,Unclear
+306,pain,Reddit,,Unclear
+306,pain,Reddit,,Unclear
+306,pain,Reddit,,Unclear
+306,shortness of breath,Reddit,,Unclear
+306,inflammation,Reddit,,Unclear
+307,fatigue,Reddit,,Unclear
+308,shortness of breath,Reddit,,Unclear
+309,nausea,Reddit,,Unclear
+309,numb,Reddit,,Unclear
+309,headache,Reddit,,Unclear
+309,pain,Reddit,,Unclear
+309,numb,Reddit,,Unclear
+309,pain,Reddit,,Unclear
+310,shortness of breath,Reddit,severe,Recovery
+310,shortness of breath,Reddit,mild,Recovery
+310,fatigue,Reddit,severe,Recovery
+310,fatigue,Reddit,mild,Recovery
+312,brain fog,Reddit,,Recovery
+313,shortness of breath,Reddit,,Recovery
+314,shortness of breath,Reddit,,Relapse
+314,anxiety,Reddit,,Relapse
+315,fatigue,Reddit,,Recovery
+315,inflammation,Reddit,,Recovery
+315,inflammation,Reddit,,Recovery
+316,shortness of breath,Reddit,,Relapse
+316,numb,Reddit,,Relapse
+316,dizziness,Reddit,,Relapse
+317,shortness of breath,Reddit,,Unclear
+318,pain,Reddit,,Relapse
+318,shortness of breath,Reddit,,Relapse
+319,shortness of breath,Reddit,mild,Recovery
+319,shortness of breath,Reddit,moderate,Recovery
+319,numb,Reddit,mild,Recovery
+319,numb,Reddit,moderate,Recovery
+320,shortness of breath,Reddit,,Recovery
+320,dizziness,Reddit,,Recovery
+320,shortness of breath,Reddit,,Recovery
+321,fatigue,Reddit,mild,Recovery
+321,fatigue,Reddit,severe,Recovery
+321,malaise,Reddit,mild,Recovery
+321,malaise,Reddit,severe,Recovery
+321,brain fog,Reddit,mild,Recovery
+321,brain fog,Reddit,severe,Recovery
+321,fatigue,Reddit,mild,Recovery
+321,fatigue,Reddit,severe,Recovery
+321,malaise,Reddit,mild,Recovery
+321,malaise,Reddit,severe,Recovery
+321,fatigue,Reddit,mild,Recovery
+321,fatigue,Reddit,severe,Recovery
+321,brain fog,Reddit,mild,Recovery
+321,brain fog,Reddit,severe,Recovery
+321,fatigue,Reddit,mild,Recovery
+321,fatigue,Reddit,severe,Recovery
+321,shortness of breath,Reddit,mild,Recovery
+321,shortness of breath,Reddit,severe,Recovery
+321,malaise,Reddit,mild,Recovery
+321,malaise,Reddit,severe,Recovery
+321,pain,Reddit,mild,Recovery
+321,pain,Reddit,severe,Recovery
+322,shortness of breath,Reddit,,Recovery
+322,shortness of breath,Reddit,,Recovery
+324,headache,Reddit,,Persistent
+324,fatigue,Reddit,,Persistent
+324,fatigue,Reddit,,Persistent
+324,fatigue,Reddit,,Persistent
+324,headache,Reddit,,Persistent
+325,shortness of breath,Reddit,,Recovery
+326,shortness of breath,Reddit,,Recovery
+327,pain,Reddit,,Unclear
+327,pain,Reddit,,Unclear
+327,fatigue,Reddit,,Unclear
+327,anxiety,Reddit,,Unclear
+327,depression,Reddit,,Unclear
+328,shortness of breath,Reddit,,Unclear
+329,shortness of breath,Reddit,severe,Recovery
+329,fatigue,Reddit,severe,Recovery
+329,fatigue,Reddit,severe,Recovery
+329,malaise,Reddit,severe,Recovery
+329,shortness of breath,Reddit,severe,Recovery
+329,fatigue,Reddit,severe,Recovery
+330,fatigue,Reddit,,Persistent
+330,fatigue,Reddit,,Persistent
+330,fatigue,Reddit,,Persistent
+330,fatigue,Reddit,,Persistent
+330,anxiety,Reddit,,Persistent
+330,nausea,Reddit,,Persistent
+331,pain,Reddit,,Unclear
+331,pain,Reddit,,Unclear
+331,pain,Reddit,,Unclear
+331,pain,Reddit,,Unclear
+331,shortness of breath,Reddit,,Unclear
+332,shortness of breath,Reddit,,Recovery
+332,fatigue,Reddit,,Recovery
+333,shortness of breath,Reddit,,Recovery
+334,shortness of breath,Reddit,,Recovery
+335,pain,Reddit,,Recovery
+336,pain,Reddit,,Unclear
+336,pain,Reddit,,Unclear
+336,pain,Reddit,,Unclear
+336,shortness of breath,Reddit,,Unclear
+336,pain,Reddit,,Unclear
+336,inflammation,Reddit,,Unclear
+337,fatigue,Reddit,,Unclear
+337,headache,Reddit,,Unclear
+337,shortness of breath,Reddit,,Unclear
+337,fatigue,Reddit,,Unclear
+340,shortness of breath,Reddit,severe,Unclear
+340,pain,Reddit,severe,Unclear
+340,pain,Reddit,severe,Unclear
+340,shortness of breath,Reddit,severe,Unclear
+340,dizziness,Reddit,severe,Unclear
+340,pain,Reddit,severe,Unclear
+340,pain,Reddit,severe,Unclear
+340,headache,Reddit,severe,Unclear
+340,pain,Reddit,severe,Unclear
+341,pain,Reddit,,Recovery
+341,shortness of breath,Reddit,,Recovery
+342,shortness of breath,Reddit,,Unclear
+343,shortness of breath,Reddit,,Recovery
+343,inflammation,Reddit,,Recovery
+343,shortness of breath,Reddit,,Recovery
+344,shortness of breath,Reddit,,Unclear
+344,headache,Reddit,,Unclear
+344,shortness of breath,Reddit,,Unclear
+345,headache,Reddit,,Unclear
+345,shortness of breath,Reddit,,Unclear
+346,fatigue,Reddit,,Relapse
+346,malaise,Reddit,,Relapse
+346,malaise,Reddit,,Relapse
+346,fatigue,Reddit,,Relapse
+346,malaise,Reddit,,Relapse
+346,malaise,Reddit,,Relapse
+346,malaise,Reddit,,Relapse
+346,fatigue,Reddit,,Relapse
+348,headache,Reddit,,Relapse
+348,headache,Reddit,,Relapse
+349,fatigue,Reddit,,Unclear
+349,dizziness,Reddit,,Unclear
+351,pain,Reddit,,Relapse
+352,fatigue,Reddit,,Recovery
+352,fatigue,Reddit,,Recovery
+352,sleep,Reddit,,Recovery
+353,dizziness,Reddit,,Unclear
+354,anxiety,Reddit,,Recovery
+356,numb,Reddit,,Relapse
+356,numb,Reddit,,Relapse
+356,numb,Reddit,,Relapse
+357,headache,Reddit,,Unclear
+358,dizziness,Reddit,,Unclear
+359,anxiety,Reddit,,Persistent
+359,migraine,Reddit,,Persistent
+359,fatigue,Reddit,,Persistent
+359,tingling,Reddit,,Persistent
+359,tingling,Reddit,,Persistent
+359,fatigue,Reddit,,Persistent
+359,fatigue,Reddit,,Persistent
+360,dizziness,Reddit,,Unclear
+361,headache,Reddit,,Recovery
+361,fatigue,Reddit,,Recovery
+362,anxiety,Reddit,,Recovery
+363,depression,Reddit,severe,Recovery
+363,pain,Reddit,severe,Recovery
+363,pain,Reddit,severe,Recovery
+364,pain,Reddit,,Recovery
+364,headache,Reddit,,Recovery
+364,pain,Reddit,,Recovery
+364,pain,Reddit,,Recovery
+367,pain,Reddit,severe,Relapse
+367,pain,Reddit,severe,Relapse
+370,fatigue,Reddit,,Unclear
+371,fatigue,Reddit,,Recovery
+373,pain,Reddit,,Unclear
+373,pain,Reddit,,Unclear
+373,pain,Reddit,,Unclear
+373,pain,Reddit,,Unclear
+373,dizziness,Reddit,,Unclear
+374,pain,Reddit,,Persistent
+378,fatigue,Reddit,,Recovery
+381,pain,Reddit,,Recovery
+382,anxiety,Reddit,severe,Unclear
+383,fatigue,Reddit,mild,Persistent
+384,pain,Reddit,severe,Unclear
+384,headache,Reddit,severe,Unclear
+384,fatigue,Reddit,severe,Unclear
+385,brain fog,Reddit,,Recovery
+385,anxiety,Reddit,,Recovery
+385,brain fog,Reddit,,Recovery
+385,anxiety,Reddit,,Recovery
+386,headache,Reddit,,Recovery
+386,brain fog,Reddit,,Recovery
+386,headache,Reddit,,Recovery
+387,panic attacks,Reddit,,Recovery
+391,migraine,Reddit,moderate,Relapse
+392,dizziness,Reddit,,Recovery
+394,pain,Reddit,,Recovery
+394,pain,Reddit,,Recovery
+394,pain,Reddit,,Recovery
+394,dizziness,Reddit,,Recovery
+394,brain fog,Reddit,,Recovery
+395,pain,Reddit,,Recovery
+396,fatigue,Reddit,,Unclear
+396,brain fog,Reddit,,Unclear
+397,fatigue,Reddit,,Recovery
+397,migraine,Reddit,,Recovery
+397,migraine,Reddit,,Recovery
+397,headache,Reddit,,Recovery
+397,fatigue,Reddit,,Recovery
+398,panic attacks,Reddit,,Persistent
+398,sleep,Reddit,,Persistent
+399,pain,Reddit,,Recovery
+400,panic attacks,Reddit,,Recovery
+400,pain,Reddit,,Recovery
+403,migraine,Reddit,,Unclear
+403,dizziness,Reddit,,Unclear
+403,headache,Reddit,,Unclear
+404,pain,Reddit,severe,Recovery
+404,pain,Reddit,severe,Recovery
+404,nausea,Reddit,severe,Recovery
+404,dizziness,Reddit,severe,Recovery
+404,pain,Reddit,severe,Recovery
+404,pain,Reddit,severe,Recovery
+405,dizziness,Reddit,extreme,Unclear
+406,depression,Reddit,severe,Recovery
+408,nausea,Reddit,,Persistent
+408,pain,Reddit,,Persistent
+408,pain,Reddit,,Persistent
+408,dizziness,Reddit,,Persistent
+408,pain,Reddit,,Persistent
+408,nausea,Reddit,,Persistent
+409,fatigue,Reddit,,Recovery
+410,pain,Reddit,mild,Unclear
+410,numb,Reddit,mild,Unclear
+410,nausea,Reddit,mild,Unclear
+410,numb,Reddit,mild,Unclear
+411,migraine,Reddit,,Unclear
+412,pain,Reddit,,Unclear
+415,brain fog,Reddit,,Recovery
+416,fatigue,Reddit,severe,Persistent
+416,brain fog,Reddit,severe,Persistent
+418,brain fog,Reddit,,Recovery
+419,brain fog,Reddit,,Persistent
+421,fatigue,Reddit,,Unclear
+422,fatigue,Reddit,mild,Unclear
+422,migraine,Reddit,mild,Unclear
+422,brain fog,Reddit,mild,Unclear
+422,fatigue,Reddit,mild,Unclear
+422,anxiety,Reddit,mild,Unclear
+423,headache,Reddit,,Unclear
+426,sleep,Reddit,mild,Recovery
+426,sleep,Reddit,extreme,Recovery
+426,sleep,Reddit,mild,Recovery
+426,sleep,Reddit,extreme,Recovery
+426,fatigue,Reddit,mild,Recovery
+426,fatigue,Reddit,extreme,Recovery
+427,sleep,Reddit,mild,Unclear
+427,fatigue,Reddit,mild,Unclear
+427,brain fog,Reddit,mild,Unclear
+428,fatigue,Reddit,,Recovery
+431,brain fog,Reddit,,Unclear
+432,sleep,Reddit,,Unclear
+432,sleep,Reddit,,Unclear
+432,sleep,Reddit,,Unclear
+432,pain,Reddit,,Unclear
+432,pain,Reddit,,Unclear
+432,headache,Reddit,,Unclear
+432,fatigue,Reddit,,Unclear
+432,fatigue,Reddit,,Unclear
+432,fatigue,Reddit,,Unclear
+432,fatigue,Reddit,,Unclear
+432,fatigue,Reddit,,Unclear
+433,pain,Reddit,,Recovery
+434,fatigue,Reddit,,Recovery
+434,fatigue,Reddit,,Recovery
+434,brain fog,Reddit,,Recovery
+434,brain fog,Reddit,,Recovery
+434,brain fog,Reddit,,Recovery
+434,brain fog,Reddit,,Recovery
+435,brain fog,Reddit,severe,Unclear
+435,tingling,Reddit,severe,Unclear
+435,pain,Reddit,severe,Unclear
+435,pain,Reddit,severe,Unclear
+435,pain,Reddit,severe,Unclear
+435,pain,Reddit,severe,Unclear
+435,numb,Reddit,severe,Unclear
+435,panic attacks,Reddit,severe,Unclear
+435,nausea,Reddit,severe,Unclear
+435,fatigue,Reddit,severe,Unclear
+435,brain fog,Reddit,severe,Unclear
+437,headache,Reddit,severe,Recovery
+437,migraine,Reddit,severe,Recovery
+437,malaise,Reddit,severe,Recovery
+437,pain,Reddit,severe,Recovery
+437,pain,Reddit,severe,Recovery
+437,pain,Reddit,severe,Recovery
+437,headache,Reddit,severe,Recovery
+437,migraine,Reddit,severe,Recovery
+437,pain,Reddit,severe,Recovery
+438,brain fog,Reddit,,Recovery
+438,headache,Reddit,,Recovery
+438,pain,Reddit,,Recovery
+441,headache,Reddit,severe,Persistent
+442,brain fog,Reddit,,Recovery
+443,sleep,Reddit,,Recovery
+443,sleep,Reddit,,Recovery
+443,brain fog,Reddit,,Recovery
+443,dizziness,Reddit,,Recovery
+446,brain fog,Reddit,severe,Recovery
+446,depression,Reddit,severe,Recovery
+446,anxiety,Reddit,severe,Recovery
+446,panic attacks,Reddit,severe,Recovery
+447,inflammation,Reddit,,Recovery
+447,fatigue,Reddit,,Recovery
+447,fatigue,Reddit,,Recovery
+449,pain,Reddit,,Unclear
+449,pain,Reddit,,Unclear
+449,pain,Reddit,,Unclear
+449,pain,Reddit,,Unclear
+450,fatigue,Reddit,,Recovery
+451,brain fog,Reddit,,Recovery
+451,fatigue,Reddit,,Recovery
+451,brain fog,Reddit,,Recovery
+451,inflammation,Reddit,,Recovery
+453,headache,Reddit,,Recovery
+453,numb,Reddit,,Recovery
+454,depression,Reddit,,Relapse
+454,depression,Reddit,,Relapse
+454,anxiety,Reddit,,Relapse
+454,anxiety,Reddit,,Relapse
+455,brain fog,Reddit,,Recovery
+455,headache,Reddit,,Recovery
+455,pain,Reddit,,Recovery
+456,headache,Reddit,,Recovery
+457,headache,Reddit,,Recovery
+457,fatigue,Reddit,,Recovery
+457,migraine,Reddit,,Recovery
+463,brain fog,Reddit,,Recovery
+463,headache,Reddit,,Recovery
+463,pain,Reddit,,Recovery
+466,fatigue,Reddit,,Recovery
+467,headache,Reddit,,Unclear
+467,anxiety,Reddit,,Unclear
+468,pain,Reddit,extreme,Persistent
+468,brain fog,Reddit,extreme,Persistent
+468,pain,Reddit,extreme,Persistent
+468,malaise,Reddit,extreme,Persistent
+468,pain,Reddit,extreme,Persistent
+469,brain fog,Reddit,,Persistent
+469,inflammation,Reddit,,Persistent
+470,brain fog,Reddit,,Unclear
+472,fatigue,Reddit,,Recovery
+472,brain fog,Reddit,,Recovery
+472,fatigue,Reddit,,Recovery
+472,sleep,Reddit,,Recovery
+473,fatigue,Reddit,,Recovery
+474,brain fog,Reddit,,Unclear
+474,brain fog,Reddit,,Unclear
+475,anxiety,Reddit,,Unclear
+477,brain fog,Reddit,,Recovery
+477,headache,Reddit,,Recovery
+477,brain fog,Reddit,,Recovery
+477,headache,Reddit,,Recovery
+477,headache,Reddit,,Recovery
+477,brain fog,Reddit,,Recovery
+477,headache,Reddit,,Recovery
+477,headache,Reddit,,Recovery
+477,headache,Reddit,,Recovery
+477,brain fog,Reddit,,Recovery
+477,headache,Reddit,,Recovery
+477,headache,Reddit,,Recovery
+477,headache,Reddit,,Recovery
+478,brain fog,Reddit,,Recovery
+478,brain fog,Reddit,,Recovery
+478,headache,Reddit,,Recovery
+478,brain fog,Reddit,,Recovery
+478,headache,Reddit,,Recovery
+478,headache,Reddit,,Recovery
+478,headache,Reddit,,Recovery
+478,brain fog,Reddit,,Recovery
+478,brain fog,Reddit,,Recovery
+478,headache,Reddit,,Recovery
+478,headache,Reddit,,Recovery
+478,headache,Reddit,,Recovery
+478,brain fog,Reddit,,Recovery
+478,headache,Reddit,,Recovery
+478,headache,Reddit,,Recovery
+478,headache,Reddit,,Recovery
+478,headache,Reddit,,Recovery
+480,fatigue,Reddit,extreme,Persistent
+480,fatigue,Reddit,moderate,Persistent
+480,fatigue,Reddit,intense,Persistent
+480,pain,Reddit,extreme,Persistent
+480,pain,Reddit,moderate,Persistent
+480,pain,Reddit,intense,Persistent
+480,brain fog,Reddit,extreme,Persistent
+480,brain fog,Reddit,moderate,Persistent
+480,brain fog,Reddit,intense,Persistent
+480,nausea,Reddit,extreme,Persistent
+480,nausea,Reddit,moderate,Persistent
+480,nausea,Reddit,intense,Persistent
+480,fatigue,Reddit,extreme,Persistent
+480,fatigue,Reddit,moderate,Persistent
+480,fatigue,Reddit,intense,Persistent
+480,sleep,Reddit,extreme,Persistent
+480,sleep,Reddit,moderate,Persistent
+480,sleep,Reddit,intense,Persistent
+480,nausea,Reddit,extreme,Persistent
+480,nausea,Reddit,moderate,Persistent
+480,nausea,Reddit,intense,Persistent
+483,brain fog,Reddit,,Recovery
+485,brain fog,Reddit,severe,Recovery
+485,brain fog,Reddit,moderate,Recovery
+485,headache,Reddit,severe,Recovery
+485,headache,Reddit,moderate,Recovery
+485,brain fog,Reddit,severe,Recovery
+485,brain fog,Reddit,moderate,Recovery
+485,brain fog,Reddit,severe,Recovery
+485,brain fog,Reddit,moderate,Recovery
+486,depression,Reddit,,Persistent
+487,fatigue,Reddit,severe,Recovery
+487,depression,Reddit,severe,Recovery
+487,anxiety,Reddit,severe,Recovery
+489,brain fog,Reddit,,Recovery
+490,headache,Reddit,,Recovery
+490,fatigue,Reddit,,Recovery
+490,shortness of breath,Reddit,,Recovery
+493,sleep,Reddit,,Unclear
+494,fatigue,Reddit,,Recovery
+494,fatigue,Reddit,,Recovery
+494,inflammation,Reddit,,Recovery
+494,brain fog,Reddit,,Recovery
+494,pain,Reddit,,Recovery
